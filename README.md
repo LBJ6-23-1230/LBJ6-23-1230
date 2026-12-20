@@ -10,7 +10,7 @@ I'm a computer science undergraduate at Wuhan University of Technology. I build 
 
 | Project | What we built |
 | --- | --- |
-| [知学 Mate · HarmonyOS study assistant](https://github.com/LBJ6-23-1230/C4-AI-competition) | An ArkTS and Flask app that generates practice, grades answers, and uses the results to update a study plan. I led the team and worked on core development. **C4-AI national third prize**; the linked repo is from an earlier round. |
+| **知学 Mate · HarmonyOS study assistant** | An ArkTS and Flask app that generates practice, grades answers, and uses the results to update a study plan. I led the team and worked on core development. **C4-AI national third prize**. The finals repository is private. |
 | [知序方舟 · Study planning agent](https://github.com/LBJ6-23-1230/ICT-by-xzhzyyheb) | A Huawei Cloud AgentArts workflow that uses MCP tools to look up course data and plan review. The workbench shows which tools ran and what evidence the recommendation used. I led the team and worked on the gateway and tool integration. |
 | [Environmental monitoring & alerts](https://github.com/LBJ6-23-1230/Embedded-System-Applications-Final-Course-Project) | An STM32/FreeRTOS project for temperature, humidity, and light monitoring. I used QEMU and serial inputs to check alerts, missing data, and recovery. |
 
