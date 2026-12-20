@@ -23,6 +23,17 @@ I'm a computer science undergraduate at Wuhan University of Technology. I build 
 
 **Currently exploring｜最近在学：** How to test whether an Agent's answer is supported by its tool results, not just whether it sounds right.
 
+## GitHub activity · 账号数据
+
+<p align="center">
+  <img height="165" alt="GitHub account statistics" src="https://github-readme-stats.vercel.app/api?username=LBJ6-23-1230&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" alt="Languages used in repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LBJ6-23-1230&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LBJ6-23-1230/LBJ6-23-1230/output/github-snake.svg" alt="contribution snake" width="100%" />
+</p>
+
 <details>
 <summary>📓 航行日志 · Captain's log</summary>
 
