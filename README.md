@@ -1,53 +1,30 @@
-﻿<div align="center">
-  <img src="./assets/banner.svg" alt="Ziheng Xu" width="100%" />
-</div>
-
-<br/>
-
-<p align="center">
-  <i>Computer science student · AI agents, multimodal systems, and the engineering around them</i>
-</p>
-
-Most of the repositories here are coursework, competition projects, and small tools. I'm currently learning how to build agents that survive contact with reality: perception, tool use, evaluation, and the unglamorous parts — latency, cost, and failure modes.
-
-## Currently learning
-
-- **AI agents** — tool use, multi-agent orchestration, evaluation and failure analysis
-- **Multimodal systems** — vision-language pipelines, OCR, speech in and out
-- **HarmonyOS / ArkTS** — native app development and on-device capability
-- **Mathematical modeling** — CUMCM problems, and writing the results up in LaTeX
-- **Computer systems** — digital logic, computer architecture
-
-## Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,latex,pytorch,git,github,linux,vscode&perline=11" />
-</p>
-
-## GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LBJ6-23-1230&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LBJ6-23-1230&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LBJ6-23-1230/LBJ6-23-1230/output/github-snake.svg" alt="contribution snake" width="100%" />
-</p>
-
-## Selected projects
-
-| Repository | What it is |
-| --- | --- |
-| [ICT-mingtu-by-xzhzyyheb](https://github.com/LBJ6-23-1230/ICT-mingtu-by-xzhzyyheb) | Huawei ICT Competition, Track 2 — 明途, an agent for visually impaired users |
-| [C4-AI-competition](https://github.com/LBJ6-23-1230/C4-AI-competition) | C4-AI competition project — frontend and backend |
-| [CUMCM-Training-Problems](https://github.com/LBJ6-23-1230/CUMCM-Training-Problems) | Mathematical modeling training sets and solutions, written in LaTeX |
-| [C4-AI-project](https://github.com/LBJ6-23-1230/C4-AI-project) | Earlier C4-AI prototype (Python) |
-
-## Now
-
-Building **明途 (MingTu)** — a phone worn on the chest that watches what is ahead and tells a visually impaired user what it is, where to go, and what to bring. Three agents run in parallel: perception, dialogue, and procedure. Built on Huawei Cloud AgentArts.
-
 <div align="center">
-  <img src="./assets/footer.png" width="100%" />
+  <img src="./assets/banner.svg" alt="Ziheng Xu · Computer Science at Wuhan University of Technology" width="100%" />
 </div>
+
+<p align="center"><strong>AI agents · Multimodal applications · Software engineering</strong></p>
+
+I'm a computer science undergraduate at Wuhan University of Technology. I build AI applications and like tracing what happens between a user's request and the result on screen: which tool ran, what data it used, and where things broke.
+
+## Selected projects · 代表项目
+
+| Project | What we built |
+| --- | --- |
+| [知学 Mate · HarmonyOS study assistant](https://github.com/LBJ6-23-1230/C4-AI-competition) | An ArkTS and Flask app that generates practice, grades answers, and uses the results to update a study plan. I led the team and worked on core development. **C4-AI national third prize**; the linked repo is from an earlier round. |
+| [知序方舟 · Study planning agent](https://github.com/LBJ6-23-1230/ICT-by-xzhzyyheb) | A Huawei Cloud AgentArts workflow that uses MCP tools to look up course data and plan review. The workbench shows which tools ran and what evidence the recommendation used. I led the team and worked on the gateway and tool integration. |
+| [Environmental monitoring & alerts](https://github.com/LBJ6-23-1230/Embedded-System-Applications-Final-Course-Project) | An STM32/FreeRTOS project for temperature, humidity, and light monitoring. I used QEMU and serial inputs to check alerts, missing data, and recovery. |
+
+## What I'm exploring · 最近在学
+
+- **Agent evaluation:** Can I trace an answer back to the right tool result or source?
+- **Multimodal interfaces:** Where do OCR and speech help, and when should the app ask the user to confirm?
+- **Systems:** Building with Python, Flask, TypeScript/ArkTS and C/C++; using SQL and Git along the way.
+
+<details>
+<summary>📓 航行日志 · Captain's log</summary>
+
+写代码之外，我喜欢读历史和古诗词。比起只背名句，我更喜欢追问：这首诗写在什么时候？当时的人站在哪里，看见的又是什么？
+
+这个习惯也带进了我的项目：看到一个结果，先去找它的来路。
+
+</details>
