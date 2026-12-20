@@ -14,11 +14,14 @@ I'm a computer science undergraduate at Wuhan University of Technology. I build 
 | [知序方舟 · Study planning agent](https://github.com/LBJ6-23-1230/ICT-by-xzhzyyheb) | A Huawei Cloud AgentArts workflow that uses MCP tools to look up course data and plan review. The workbench shows which tools ran and what evidence the recommendation used. I led the team and worked on the gateway and tool integration. |
 | [Environmental monitoring & alerts](https://github.com/LBJ6-23-1230/Embedded-System-Applications-Final-Course-Project) | An STM32/FreeRTOS project for temperature, humidity, and light monitoring. I used QEMU and serial inputs to check alerts, missing data, and recovery. |
 
-## What I'm exploring · 最近在学
+## Technical practice · 专业能力
 
-- **Agent evaluation:** Can I trace an answer back to the right tool result or source?
-- **Multimodal interfaces:** Where do OCR and speech help, and when should the app ask the user to confirm?
-- **Systems:** Building with Python, Flask, TypeScript/ArkTS and C/C++; using SQL and Git along the way.
+- **Agent development｜智能体开发** — Break tasks into steps, connect LLM APIs and MCP tools, and trace a request from tool call to final answer. In 知序方舟, the workbench lets me check which tool ran and what it returned.
+- **Application engineering｜应用工程** — Build Flask APIs and connect them to ArkTS/ArkUI or React clients. In 知学 Mate, I helped test the full flow from submitting an answer to updating the study plan.
+- **Data & machine learning｜数据与机器学习** — Use pandas to clean data and scikit-learn to compare regression models; combine semantic similarity and TF-IDF keyword matching for job ranking.
+- **Embedded systems & testing｜嵌入式与验证** — Write C for STM32/FreeRTOS and use Python to feed test data over a serial interface in QEMU, checking how the system handles abnormal readings, lost input, and recovery.
+
+**Currently exploring｜最近在学：** How to test whether an Agent's answer is supported by its tool results, not just whether it sounds right.
 
 <details>
 <summary>📓 航行日志 · Captain's log</summary>
